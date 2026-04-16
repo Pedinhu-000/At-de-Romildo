@@ -1,0 +1,34 @@
+html, body{
+    height: 100%;
+    background: #CCC;
+    margin-top: 0px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+header{
+    width: 100%;
+    height: 20%;
+    background:  #99cc00;
+    padding-top: 40px;
+}
+
+nav{
+    width: 30%;
+    height: 50%;
+    background:  #FFCC00;
+    float: left;
+}
+
+    div#corpo{
+        width: 100%;
+        height: 50%;
+        background:  #99FFFF;
+    }
+
+    footer {
+        width: 100%;
+        height: 10%;
+        background: #99CC00;
+
+    }
